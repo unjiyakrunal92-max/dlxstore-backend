@@ -15,7 +15,7 @@ if (!postgres) require('./config/db')();
 
 // ── Middleware ────────────────────────────────────────────────
 app.use(cors({
-  origin: (postgres || mumbai) ? (process.env.CLIENT_URL || '').split(',').map(url => url.trim()).filter(Boolean) : true,
+  origin: (postgres || mumbai) ? [...(process.env.CLIENT_URL || '').split(',').map(url => url.trim().replace(/\/$/, '')).filter(Boolean),'https://www.dhanlaxmielectronics.shop','https://dhanlaxmielectronics.shop'] : true,
   credentials: true,
   methods:     ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization'],
@@ -27,10 +27,21 @@ app.use(express.urlencoded({ extended: true }));
 if (postgres) {
   // The same /api URLs can be tested on a separate staging server.
   const db = require('./postgres/db')();
+  // Keep public browsing available while the initial private import commits.
+  let imported = process.env.REQUIRE_SHOP_IMPORT !== 'true';
+  async function checkImport() {
+    if (!imported) imported = (await db.query('select 1 from shop.credentials limit 1')).rows.length > 0;
+    return imported;
+  }
+  app.use('/api', async (req,res,next)=>{
+    if (req.method==='GET' && /^\/products(\/|$)/.test(req.path)) return next();
+    if (await checkImport()) return next();
+    res.set('Retry-After','60').status(503).json({success:false,message:'The store is updating. Please try again shortly.'});
+  });
   app.get('/ready',async(req,res)=>{
     try {
       await db.query('select 1 from shop.profiles,public.products limit 1');
-      res.json({status:'ok',database:'postgres'});
+      res.json({status:await checkImport()?'ok':'importing',database:'postgres'});
     } catch {res.status(503).json({status:'unavailable'});}
   });
   app.use('/api', require('./postgres/routes')(db));
