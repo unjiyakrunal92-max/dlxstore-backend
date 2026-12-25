@@ -1,5 +1,5 @@
 const Cart    = require('../models/Cart');
-const Product = require('../models/product');
+const { lookup, validQuantity } = require('../utils/pricing');
 
 // ── GET /api/cart ─────────────────────────────────────────────
 // Get the current user's cart
@@ -30,45 +30,18 @@ const getCart = async (req, res, next) => {
 };
 
 // ── POST /api/cart ────────────────────────────────────────────
-// Add item to cart — accepts product snapshot from frontend (no DB lookup required)
+// Always look up the price on the server.
 const addToCart = async (req, res, next) => {
   try {
     if (req.user.id === 'admin')
       return res.status(400).json({ success: false, message: 'Admin cannot use cart' });
 
-    const {
-      productId,
-      quantity = 1,
-      selectedColor,
-      selectedSize,
-      // Accept full product snapshot from frontend
-      name,
-      price,
-      image,
-      brand,
-    } = req.body;
-
-    if (!productId)
-      return res.status(400).json({ success: false, message: 'productId is required' });
-
-    // Try DB lookup first (optional — works with or without products in DB)
-    let productSnapshot = { name, price, image, brand };
-    const dbProduct = await Product.findOne({ id: productId });
-
-    if (dbProduct) {
-      // Use DB data (source of truth)
-      if (!dbProduct.inStock)
-        return res.status(400).json({ success: false, message: 'Product is out of stock' });
-      productSnapshot = {
-        name:  dbProduct.name,
-        price: dbProduct.price,
-        image: dbProduct.image,
-        brand: dbProduct.brand,
-      };
-    } else if (!name || !price) {
-      // No DB record AND no snapshot data sent — reject
-      return res.status(404).json({ success: false, message: 'Product not found' });
-    }
+    const {productId, quantity=1, selectedColor, selectedSize} = req.body;
+    if (typeof productId !== 'string' || !validQuantity(quantity))
+      return res.status(400).json({success:false,message:'Invalid product or quantity'});
+    const productSnapshot = (await lookup([productId])).get(productId);
+    if (!productSnapshot?.inStock || !(productSnapshot.price > 0))
+      return res.status(409).json({success:false,message:'Please contact the store for availability and pricing'});
 
     let cart = await Cart.findOne({ user: req.user.id });
     if (!cart) {
@@ -84,10 +57,14 @@ const addToCart = async (req, res, next) => {
     );
 
     if (existingIndex > -1) {
-      cart.items[existingIndex].quantity += Number(quantity);
+      const item = cart.items[existingIndex];
+      if (!validQuantity(item.quantity + Number(quantity)))
+        return res.status(400).json({success:false,message:'Invalid quantity'});
+      item.quantity += Number(quantity);
+      item.price = productSnapshot.price;
     } else {
       cart.items.push({
-        product:       dbProduct?._id || null,
+        product:       productSnapshot._id || null,
         productId,
         name:          productSnapshot.name,
         price:         Number(productSnapshot.price),
@@ -126,7 +103,7 @@ const updateCartItem = async (req, res, next) => {
     const { quantity } = req.body;
     const { productId } = req.params;
 
-    if (!quantity || quantity < 1)
+    if (!validQuantity(quantity))
       return res.status(400).json({ success: false, message: 'Quantity must be at least 1' });
 
     const cart = await Cart.findOne({ user: req.user.id });

@@ -1,0 +1,410 @@
+[
+  {
+    "id": "tv1",
+    "price": 19599,
+    "inStock": true,
+    "name": "Bush 109 cm (43 inch) Full HD Smart LED TV, Black,",
+    "brand": "BUSH",
+    "image": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:450/bush/494496060/0/phbUkqmQeK-1qS-yHGQAYQ-Bush-JMK43-Full-HD-LED-TV-494496060-i-1-1200Wx1200H.jpeg"
+  },
+  {
+    "id": "tv2",
+    "price": 11000,
+    "inStock": true,
+    "name": "Bush LED TV with Premium Frameless Design| Dolby Atmos, 80 cm (32 inch)Smart Android Based TV 2025 Edition ",
+    "brand": "BUSH",
+    "image": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:450/bush/494496058/0/sSELIHKMQt-82aqHEAyfxT-Bush-JMK32-PRO-HD-LED-TV-494496058-i-1-1200Wx1200H.jpeg"
+  },
+  {
+    "id": "fan1",
+    "price": 2300,
+    "inStock": true,
+    "name": "V-GUARD HAIZE 1200MM CEILING FAN",
+    "brand": "V-Guard",
+    "image": "https://www.vguard.in/uploads/product/haize-cherry-brown.jpg"
+  },
+  {
+    "id": "fan2",
+    "price": 1850,
+    "inStock": true,
+    "name": "V-Guard Lilto CHERRY BROWN with 24 Months Warranty 1200 mm Ceiling Fan",
+    "brand": "V-Guard",
+    "image": "https://www.vguard.in/uploads/product/lilto-vx-1.jpg"
+  },
+  {
+    "id": "fan3",
+    "price": 1850,
+    "inStock": true,
+    "name": "HAVELLS Reo Utsav ES High Speed with 1 Year Warranty 1200 mm Ceiling Fan",
+    "brand": "Havells",
+    "image": "https://havells.com/media/catalog/product/cache/844a913d283fe95e56e39582c5f2767b/f/r/frcut1sbrn36.jpg"
+  },
+  {
+    "id": "fan4",
+    "price": 1800,
+    "inStock": true,
+    "name": "POLAR Commander 1200mm Ceiling Fan",
+    "brand": "Polar",
+    "image": "https://m.media-amazon.com/images/I/31hzaJt0q-L._SX679_.jpg"
+  },
+  {
+    "id": "fan5",
+    "price": 1850,
+    "inStock": true,
+    "name": "POLAR Megamite 1200MM Ceiling Fan - Brown ",
+    "brand": "Polar",
+    "image": "https://m.media-amazon.com/images/I/61LAk4-pIbL._SL1200_.jpg"
+  },
+  {
+    "id": "fan6",
+    "price": 5700,
+    "inStock": true,
+    "name": "V-Guard VG-Husher BLDC most silent ceiling fan with 5 years Brand Warranty",
+    "brand": "V-Guard",
+    "image": "https://m.media-amazon.com/images/I/51Y0ZiB+fPL._SL1080_.jpg"
+  },
+  {
+    "id": "gey1",
+    "price": 3500,
+    "inStock": true,
+    "name": "V-Guard MAHA 3 L Instant Water Geyser  (White)",
+    "brand": "V-Guard",
+    "image": "https://m.media-amazon.com/images/I/21dfVcB7geL.jpg"
+  },
+  {
+    "id": "gey2",
+    "price": 5699,
+    "inStock": true,
+    "name": "Havells Carlo 5 Litre Instant Water Heater | Color Changing LED Indicator, Rust and shock proof, ISI Certified",
+    "brand": "Havells",
+    "image": "https://m.media-amazon.com/images/I/519vwfLkksL._SX679_.jpg"
+  },
+  {
+    "id": "gey3",
+    "price": 6999,
+    "inStock": true,
+    "name": "V-Guard Safe-Flo Prime 6 L Gas Water Geyser  (White)",
+    "brand": "V-Guard",
+    "image": "https://rukminim2.flixcart.com/image/832/832/xif0q/water-geyser/3/g/l/2017-safe-flo-prime-0-v-guard-6-original-imah5425nyufrq4x.jpeg"
+  },
+  {
+    "id": "gey4",
+    "price": 3099,
+    "inStock": true,
+    "name": "Seion 3 Liter Water Heater(White)",
+    "brand": "Seion",
+    "image": "https://cdn.dotpe.in/longtail/item_thumbnails/5189962/C6ACkdcz-200-200.webp "
+  },
+  {
+    "id": "ro1",
+    "price": 8500,
+    "inStock": true,
+    "name": "PureOne Aqua Jade 10 L RO + DS Control Water Purifier  (Black)",
+    "brand": "Nile",
+    "image": "https://rukminim2.flixcart.com/image/832/832/xif0q/water-purifier/y/1/3/aquajade10l-nile-original-imagz7zzgww5gvnm.jpeg"
+  },
+  {
+    "id": "ro2",
+    "price": 7500,
+    "inStock": true,
+    "name": "AQUASOUL Dolphin RO 9L Smart Disinfection RO+Copper+Zinc+Alkaline Multi Stage Purification Water Purifier",
+    "brand": "Dolphine",
+    "image": "https://m.media-amazon.com/images/I/41Pc94BVwQL._SX522_.jpg"
+  },
+  {
+    "id": "ro3",
+    "price": 6500,
+    "inStock": true,
+    "name": "B.H AQUA Dolphin GOLD+ 5 Stage Purification 9 Liter Ro, B12 Alkaline Water Purifier Filter For Home Office White And Blue",
+    "brand": "Dolphine",
+    "image": "https://m.media-amazon.com/images/I/61SmFOsyR2L._SX522_.jpg"
+  },
+  {
+    "id": "gdac_1",
+    "price": 32499,
+    "inStock": true,
+    "name": "Godrej SIC 18TTC3-WYQ 1.5 Ton 3 Star Inverter Split AC(Without Installation)",
+    "brand": "Godrej",
+    "image": "https://cdn.moglix.com/p/QTQ5QlB9gEmf3-xxlarge.jpg"
+  },
+  {
+    "id": "hiac_1",
+    "price": 35500,
+    "inStock": true,
+    "name": "Hitachi 1.5 Ton 3 Star Long Air Throw Fixed Split AC",
+    "brand": "Hitachi",
+    "image": "https://m.media-amazon.com/images/I/51ByLmhlRZL._SX679_.jpg"
+  },
+  {
+    "id": "mixture1",
+    "price": 3200,
+    "inStock": true,
+    "name": "HAVELLS VORTEX ACE TECHNOLOGY WITH DUAL EXHAUST TO ENHANCE MOTER LIFE (GHFMFGCE050) 500 W Mixer Grinder",
+    "brand": "Havells",
+    "image": "https://rukminim2.flixcart.com/image/832/832/xif0q/mixer-grinder-juicer/j/z/k/ghfmfgce050-havells-original-imahaabaqhkygbkj.jpeg"
+  },
+  {
+    "id": "washing-machine1",
+    "price": 20999,
+    "inStock": true,
+    "name": "LG 8 Kg 5 Star Smart Inverter Technology Fully Automatic Top Load Washing Machine (T80VBMB4Z, Turbodrum, Auto Prewash, Stainless Steel drum, LED Display, Smart Diagnosis, Middle Black)",
+    "brand": "LG",
+    "image": "https://m.media-amazon.com/images/I/71BITpPSjML._SL1500_.jpg"
+  },
+  {
+    "id": "blender1",
+    "price": 1699,
+    "inStock": true,
+    "name": "HAVELLS 300 W White Hand Blender, Chopper  (CLASSIQUE STAINLESS STEEL)",
+    "brand": "Havells",
+    "image": "https://m.media-amazon.com/images/I/31DJUnwGk+L._SL1200_.jpg"
+  },
+  {
+    "id": "cooler29",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 26\" ROYAL",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/tpnZ2rds/26-Royal.jpg"
+  },
+  {
+    "id": "cooler1",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" POLO",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/KCjmHGK/page-2.jpg"
+  },
+  {
+    "id": "cooler2",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" CUBE",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/h1HbVZX1/12-cube.jpg"
+  },
+  {
+    "id": "cooler3",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" MYST",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/Gfm8R9rF/12-myst.jpg"
+  },
+  {
+    "id": "cooler4",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" BLAST TOWER",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/QFtC4Bgq/12-blast-tower.jpg"
+  },
+  {
+    "id": "cooler5",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" LION TOWER",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/gp3Phtw/12-lion-tower.jpg"
+  },
+  {
+    "id": "cooler6",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" VOLT FLAP",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/TMfDnf4d/12-volt-flp.jpg"
+  },
+  {
+    "id": "cooler7",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 12\" VOLT 4 WAY",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/whkHvR2s/12-volt-4way.jpg"
+  },
+  {
+    "id": "cooler8",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" BEST MINI GREY",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/LXMY9rxP/16-best-mini-grey.jpg"
+  },
+  {
+    "id": "cooler9",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" CUBE",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/cXtQ73f7/16-cube.jpg"
+  },
+  {
+    "id": "cooler10",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" MDH",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/VY0sFw3H/16-mdh.jpg"
+  },
+  {
+    "id": "cooler11",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" VENUS",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/9HkC1Yh0/16-venus.jpg"
+  },
+  {
+    "id": "cooler12",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" PLUTO",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/ymf5dQV3/16-Pluto.jpg"
+  },
+  {
+    "id": "cooler13",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" CANDY",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/LXz9zHsH/16-candy.jpg"
+  },
+  {
+    "id": "cooler14",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" LION PRO",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/0yfHrv5h/16-lion-pro.jpg"
+  },
+  {
+    "id": "cooler15",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" VENUS FLAP",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/ZRNqZg5c/16-venus-flap.jpg"
+  },
+  {
+    "id": "cooler16",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" SMARTY BEAST",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/ycF84KZ2/16-smarty-beast.jpg"
+  },
+  {
+    "id": "cooler17",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" WINDSOR",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/kgjmCgjF/16-windsor.jpg"
+  },
+  {
+    "id": "cooler18",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" AURA NEW",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/HLkHxKyJ/16-aura-new.jpg"
+  },
+  {
+    "id": "cooler19",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" AURA",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/WWWfr7W0/16-aura.jpg"
+  },
+  {
+    "id": "cooler20",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" MT-75",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/9kX3C4c9/16-mt-75.jpg"
+  },
+  {
+    "id": "cooler21",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" CUBE TOWER",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/wrRkczSM/16-cube-tower.jpg"
+  },
+  {
+    "id": "cooler22",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" MDH TOWER",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/FCyxjKK/16-mdh-tower.jpg"
+  },
+  {
+    "id": "cooler23",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" BLAST TOWER",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/ZC6rxZX/16-blast-tower.jpg"
+  },
+  {
+    "id": "cooler24",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" SMARTY XXL",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/DHHD3m2y/16-smarty-xxl.jpg"
+  },
+  {
+    "id": "cooler25",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" BLAST GLASS TOP",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/tpctg59N/16-blast-glass-top.jpg"
+  },
+  {
+    "id": "cooler26",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 18\" ASPIRE",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/Jw2jSNgP/18-aspire.jpg"
+  },
+  {
+    "id": "cooler27",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 18\" ME 4000",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/PGjCws0j/18-me-4000.jpg"
+  },
+  {
+    "id": "cooler28",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 18\" NEW SCORPIO",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/sJzfZFx8/18-new-scorpio.jpg"
+  },
+  {
+    "id": "cooler30",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 18\" ELIE",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/VY68LCxb/18-ELIE.jpg"
+  },
+  {
+    "id": "cooler31",
+    "price": 0,
+    "inStock": true,
+    "name": "Mento Air Cooler 16\" CURV",
+    "brand": "Mento",
+    "image": "https://i.ibb.co/qMr4gHby/16-CURV.jpg"
+  }
+]

@@ -1,3 +1,4 @@
+const { lookup, validQuantity } = require('../utils/pricing');
 const Order = require('../models/Order');
 const Cart  = require('../models/Cart');
 
@@ -27,19 +28,19 @@ const placeOrder = async (req, res, next) => {
     if (!cart || cart.items.length === 0)
       return res.status(400).json({ success: false, message: 'Your cart is empty' });
 
-    // Build order items from cart snapshot
-    const items = cart.items.map((item) => ({
-      productId:     item.productId,
-      name:          item.name,
-      brand:         item.brand,
-      image:         item.image,
-      price:         item.price,
-      quantity:      item.quantity,
-      selectedColor: item.selectedColor,
-      selectedSize:  item.selectedSize,
-    }));
-
-    const itemsTotal    = items.reduce((sum, i) => sum + i.price * i.quantity, 0);
+    // A cart is a saved selection. Fetch all current prices in ONE database query.
+    const current = await lookup(cart.items.map(item => item.productId));
+    const items = [];
+    let paise = 0;
+    for (const item of cart.items) {
+      const product = current.get(item.productId);
+      if (!product?.inStock || !(product.price > 0) || !validQuantity(item.quantity) || product.price !== item.price)
+        return res.status(409).json({success:false,message:'Price or availability changed. Remove the item and add it again.'});
+      paise += Math.round(product.price * 100) * item.quantity;
+      items.push({...item.toObject(),name:product.name,price:product.price,brand:product.brand,image:product.image});
+    }
+    if (!Number.isSafeInteger(paise)) return res.status(400).json({success:false,message:'Invalid total'});
+    const itemsTotal = paise / 100;
     const cityLower     = (shippingAddress.city || '').trim().toLowerCase();
     const isAhmedabad   = /ahmedabad|ahemdabad|ahemdabda|amdavad|amdabad/i.test(cityLower);
     const shippingCharge = isAhmedabad ? 0 : 80;

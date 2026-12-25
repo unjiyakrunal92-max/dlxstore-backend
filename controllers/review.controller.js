@@ -5,7 +5,7 @@ const getProductReviews = async (req, res, next) => {
   try {
     const { productId } = req.params;
     const reviews = await Review.find({ product: productId })
-      .populate('user', 'fullName avatar email')
+      .populate('user', 'fullName avatar')
       .sort({ createdAt: -1 });
 
     const total = reviews.length;
@@ -63,7 +63,7 @@ const addReview = async (req, res, next) => {
       review.comment = comment.trim();
       review.userName = userName;
       await review.save();
-      await review.populate('user', 'fullName avatar email');
+      await review.populate('user', 'fullName avatar');
 
       return res.json({
         success: true,
@@ -82,7 +82,7 @@ const addReview = async (req, res, next) => {
       comment: comment.trim(),
     });
 
-    await review.populate('user', 'fullName avatar email');
+    await review.populate('user', 'fullName avatar');
 
     res.status(201).json({
       success: true,

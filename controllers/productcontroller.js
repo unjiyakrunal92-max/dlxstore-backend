@@ -12,8 +12,9 @@ const getProducts = async (req, res) => {
     if (trending === 'true')   filter.trending = true;
     if (search)                filter.name     = { $regex: search, $options: 'i' };
 
-    const products = await Product.find(filter).sort({ createdAt: -1 });
+    const products = await Product.find(filter).sort({ createdAt: -1 }).lean();
 
+    res.set('Cache-Control','public, max-age=15, must-revalidate');
     res.json({ count: products.length, products });
   } catch (err) {
     res.status(500).json({ message: err.message });
@@ -23,7 +24,7 @@ const getProducts = async (req, res) => {
 // ── GET /api/products/category/:category ─────────────────────
 const getByCategory = async (req, res) => {
   try {
-    const products = await Product.find({ category: req.params.category }).sort({ createdAt: -1 });
+    const products = await Product.find({ category: req.params.category }).sort({ createdAt: -1 }).lean();
     res.json({ count: products.length, products });
   } catch (err) {
     res.status(500).json({ message: err.message });

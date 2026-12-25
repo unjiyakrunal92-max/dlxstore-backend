@@ -7,7 +7,8 @@ const jwt = require('jsonwebtoken');
  * @returns {string} signed JWT
  */
 const generateToken = (id, role) => {
-  const secret = process.env.JWT_SECRET || 'dhanlaxmi_secret_key_2026';
+  const secret = process.env.JWT_SECRET;
+  if (!secret) throw new Error('JWT_SECRET is required');
   try {
     let expires = (process.env.JWT_EXPIRES_IN || '').trim();
     if (!expires || !/^\d+[smhdwy]?$/i.test(expires)) {
